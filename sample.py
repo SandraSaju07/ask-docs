@@ -1,4 +1,2 @@
 # a sample file
-
-
-sample = True
+sample = False

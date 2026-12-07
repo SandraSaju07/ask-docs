@@ -1,1 +1,1 @@
-chunk_size = 200 # trying 600 next
+chunk_size = 600 # trying 600 now
