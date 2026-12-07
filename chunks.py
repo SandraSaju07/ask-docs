@@ -1,3 +1,1 @@
 chunk_size = 400
-
-chunk_overlap = 20
