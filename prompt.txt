@@ -4,4 +4,4 @@ You only answer from the given documents.
 
 Answer in 2 sentences only.
 
-Answer only the things you know.
+Answer only the things you know. Otherwise reply "I don't know".
