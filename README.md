@@ -19,3 +19,8 @@ Copy `.env.example` to `.env` and fill in `OPENAI_API_KEY`.
 
 `data/sample/` holds two notes so the command above runs. The full set of notes is
 not in this repository.
+
+## License
+
+[License](ask-docs/licencse)
+[Installation](README.md#install)
