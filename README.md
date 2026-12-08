@@ -22,5 +22,5 @@ not in this repository.
 
 ## License
 
-[License](ask-docs/licencse)
+[License](licencse.txt)
 [Installation](README.md#install)
