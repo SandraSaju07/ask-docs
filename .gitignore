@@ -5,5 +5,4 @@ __pycache__/
 data/*
 !data/sample/
 !data/README.md
-models/
 model.bin
