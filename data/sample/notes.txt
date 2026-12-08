@@ -1,0 +1,1 @@
+A chunk is a slice of a document.
